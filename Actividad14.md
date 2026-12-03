@@ -1980,3 +1980,466 @@ $$
 ---
 
 
+
+
+
+
+### 37)
+
+
+```math
+\left[\begin{array}{ccc|c}6 & 1 & -1 & -22\\-1 & 3 & 3 & 22\\-6 & 0 & -6 & 12\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}6 & 1 & -1 & -22\\0 & 19 & 17 & 110\\0 & 0 & -900 & -1800\end{array}\right]
+```
+
+Por sustitución regresiva:
+
+**Resultado:** $x=-4$, $y=4$, $z=2$.
+
+
+### 38)
+
+
+```math
+\left[\begin{array}{ccc|c}-4 & -3 & -2 & -8\\1 & -4 & -2 & -3\\4 & -2 & 1 & 6\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}-4 & -3 & -2 & -8\\0 & 19 & 10 & 20\\0 & 0 & -124 & -248\end{array}\right]
+```
+
+Por sustitución regresiva:
+
+**Resultado:** $a=1$, $b=0$, $c=2$.
+
+
+### 39)
+
+
+```math
+\left[\begin{array}{ccc|c}1 & 5 & -4 & -14\\2 & -5 & -5 & -7\\3 & 3 & 2 & -2\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}1 & 5 & -4 & -14\\0 & -15 & 3 & 21\\0 & 0 & -174 & -348\end{array}\right]
+```
+
+Por sustitución regresiva:
+
+**Resultado:** $a=-1$, $b=-1$, $c=2$.
+
+
+### 40)
+
+
+```math
+\left[\begin{array}{ccc|c}6 & 6 & 5 & 16\\-6 & 6 & 1 & 20\\2 & -2 & 3 & 0\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}6 & 6 & 5 & 16\\0 & 72 & 36 & 216\\0 & 0 & 1440 & 2880\end{array}\right]
+```
+
+Por sustitución regresiva:
+
+**Resultado:** $x=-1$, $y=2$, $z=2$.
+
+
+### 41)
+
+
+```math
+\left[\begin{array}{ccc|c}-2 & 1 & -4 & 7\\4 & 6 & 1 & 19\\-6 & -6 & -5 & -17\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}-2 & 1 & -4 & 7\\0 & -16 & 14 & -66\\0 & 0 & -28 & -28\end{array}\right]
+```
+
+Por sustitución regresiva:
+
+**Resultado:** $a=-3$, $b=5$, $c=1$.
+
+
+### 42)
+
+
+```math
+\left[\begin{array}{ccc|c}5 & -3 & 5 & 22\\-4 & -1 & 1 & -16\\2 & 4 & -1 & 11\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}5 & -3 & 5 & 22\\0 & -17 & 25 & 8\\0 & 0 & -395 & -395\end{array}\right]
+```
+
+Por sustitución regresiva:
+
+**Resultado:** $a=4$, $b=1$, $c=1$.
+
+
+### 43)
+
+
+```math
+\left[\begin{array}{ccc|c}-3 & 5 & 0 & 26\\-6 & 4 & 1 & 26\\3 & 5 & 3 & 8\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}-3 & 5 & 0 & 26\\0 & 18 & -3 & 78\\0 & 0 & -252 & 504\end{array}\right]
+```
+
+Por sustitución regresiva:
+
+**Resultado:** $a=-2$, $b=4$, $c=-2$.
+
+
+### 44)
+
+
+```math
+\left[\begin{array}{ccc|c}5 & -5 & -1 & -30\\5 & -6 & -1 & -29\\-5 & 4 & -4 & 6\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}5 & -5 & -1 & -30\\0 & -5 & 0 & 5\\0 & 0 & 125 & 625\end{array}\right]
+```
+
+Por sustitución regresiva:
+
+**Resultado:** $a=-6$, $b=-1$, $c=5$.
+
+
+## Método de Gauss-Jordan
+
+
+### 45)
+
+
+```math
+\left[\begin{array}{ccc|c}4 & -5 & -1 & -20\\-1 & 2 & 1 & -1\\-1 & 1 & 0 & -4\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}4 & -5 & -1 & -20\\0 & 3 & 3 & -24\\0 & 0 & 0 & -132\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}1 & 0 & 1 & 0\\0 & 1 & 1 & 0\\0 & 0 & 0 & 1\end{array}\right]
+```
+
+**Resultado:** sin solución (0 = 1).
+
+### 46)
+
+
+```math
+\left[\begin{array}{ccc|c}-5 & -5 & 5 & 10\\-6 & 0 & -2 & -16\\-6 & 0 & 1 & -19\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}-5 & -5 & 5 & 10\\0 & -30 & 40 & 140\\0 & 0 & 450 & -450\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}1 & 0 & 0 & 3\\0 & 1 & 0 & -6\\0 & 0 & 1 & -1\end{array}\right]
+```
+
+
+**Resultado:** $a=3$, $b=-6$, $c=-1$.
+
+
+### 47)
+
+
+```math
+\left[\begin{array}{ccc|c}0 & -3 & -2 & -26\\1 & 0 & 2 & 1\\2 & -3 & 2 & 3\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}1 & 0 & 2 & 1\\0 & -3 & -2 & -26\\0 & 0 & 0 & -81\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}1 & 0 & 2 & 0\\0 & 1 & \frac{2}{3} & 0\\0 & 0 & 0 & 1\end{array}\right]
+```
+
+**Resultado:** sin solución (0 = 1).
+
+### 48)
+
+
+```math
+\left[\begin{array}{ccc|c}3 & 0 & -1 & 8\\-2 & 1 & 0 & -5\\-3 & -3 & 5 & -1\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}3 & 0 & -1 & 8\\0 & 3 & -2 & 1\\0 & 0 & 18 & 72\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}1 & 0 & 0 & 4\\0 & 1 & 0 & 3\\0 & 0 & 1 & 4\end{array}\right]
+```
+
+
+**Resultado:** $r=4$, $s=3$, $t=4$.
+
+
+### 49)
+
+
+```math
+\left[\begin{array}{ccc|c}0 & -6 & 3 & 15\\-3 & -6 & 0 & -6\\1 & -6 & 4 & 22\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}-3 & -6 & 0 & -6\\0 & -6 & 3 & 15\\0 & 0 & 0 & 0\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}1 & 0 & 1 & 7\\0 & 1 & - \frac{1}{2} & - \frac{5}{2}\\0 & 0 & 0 & 0\end{array}\right]
+```
+
+**Resultado:** infinitas soluciones: $x=7 - t$, $y=\frac{t}{2} - \frac{5}{2}$, $z=t$, con $t\in\mathbb R$.
+
+### 50)
+
+
+```math
+\left[\begin{array}{ccc|c}0 & -3 & 0 & 3\\2 & -2 & -6 & -6\\5 & 1 & 4 & -21\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}2 & -2 & -6 & -6\\0 & -3 & 0 & 3\\0 & 0 & -114 & 0\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}1 & 0 & 0 & -4\\0 & 1 & 0 & -1\\0 & 0 & 1 & 0\end{array}\right]
+```
+
+
+**Resultado:** $r=-4$, $s=-1$, $t=0$.
+
+
+### 51)
+
+
+```math
+\left[\begin{array}{ccc|c}-5 & 0 & 1 & -16\\-2 & 2 & 1 & -7\\5 & 2 & 4 & 11\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}-5 & 0 & 1 & -16\\0 & -10 & -3 & 3\\0 & 0 & 220 & -220\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}1 & 0 & 0 & 3\\0 & 1 & 0 & 0\\0 & 0 & 1 & -1\end{array}\right]
+```
+
+
+**Resultado:** $r=3$, $s=0$, $t=-1$.
+
+
+### 52)
+
+
+```math
+\left[\begin{array}{ccc|c}1 & 1 & -5 & 11\\-1 & -2 & -3 & 7\\6 & -5 & 0 & 28\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}1 & 1 & -5 & 11\\0 & -1 & -8 & 18\\0 & 0 & -118 & 236\end{array}\right]\longrightarrow \left[\begin{array}{ccc|c}1 & 0 & 0 & 3\\0 & 1 & 0 & -2\\0 & 0 & 1 & -2\end{array}\right]
+```
+
+
+**Resultado:** $x=3$, $y=-2$, $z=-2$.
+
+
+## Regla de Cramer
+
+
+### 53)
+
+
+```math
+D=0,\quad D_x=0,\quad D_y=0,\quad D_z=0
+```
+
+Como D = 0 y todos los determinantes sustituidos son cero, se reduce la matriz para obtener las soluciones.
+```math
+\left[\begin{array}{ccc|c}1 & 0 & 0 & 1\\0 & 1 & -1 & 3\\0 & 0 & 0 & 0\end{array}\right]
+```
+
+**Resultado:** infinitas soluciones: $x=1$, $y=t + 3$, $z=t$, con $t\in\mathbb R$.
+
+### 54)
+
+
+```math
+D=60,\quad D_a=-300,\quad D_b=360,\quad D_c=240
+```
+
+
+```math
+a=\frac{-300}{60},\quad b=\frac{360}{60},\quad c=\frac{240}{60}
+```
+
+
+**Resultado:** $a=-5$, $b=6$, $c=4$.
+
+
+### 55)
+
+
+```math
+D=-22,\quad D_x=-88,\quad D_y=-22,\quad D_z=-44
+```
+
+
+```math
+x=\frac{-88}{-22},\quad y=\frac{-22}{-22},\quad z=\frac{-44}{-22}
+```
+
+
+**Resultado:** $x=4$, $y=1$, $z=2$.
+
+
+### 56)
+
+
+```math
+D=-32,\quad D_x=96,\quad D_y=64,\quad D_z=96
+```
+
+
+```math
+x=\frac{96}{-32},\quad y=\frac{64}{-32},\quad z=\frac{96}{-32}
+```
+
+
+**Resultado:** $x=-3$, $y=-2$, $z=-3$.
+
+
+### 57)
+
+
+```math
+D=0,\quad D_x=0,\quad D_y=0,\quad D_z=0
+```
+
+Como D = 0 y todos los determinantes sustituidos son cero, se reduce la matriz para obtener las soluciones.
+```math
+\left[\begin{array}{ccc|c}1 & 0 & 3 & -12\\0 & 1 & -1 & 7\\0 & 0 & 0 & 0\end{array}\right]
+```
+
+**Resultado:** infinitas soluciones: $x=- 3 t - 12$, $y=t + 7$, $z=t$, con $t\in\mathbb R$.
+
+### 58)
+
+
+```math
+D=112,\quad D_x=224,\quad D_y=-448,\quad D_z=336
+```
+
+
+```math
+x=\frac{224}{112},\quad y=\frac{-448}{112},\quad z=\frac{336}{112}
+```
+
+
+**Resultado:** $x=2$, $y=-4$, $z=3$.
+
+
+### 59)
+
+
+```math
+D=69,\quad D_r=-207,\quad D_s=-138,\quad D_t=414
+```
+
+
+```math
+r=\frac{-207}{69},\quad s=\frac{-138}{69},\quad t=\frac{414}{69}
+```
+
+
+**Resultado:** $r=-3$, $s=-2$, $t=6$.
+
+
+### 60)
+
+
+```math
+D=108,\quad D_a=0,\quad D_b=-432,\quad D_c=-216
+```
+
+
+```math
+a=\frac{0}{108},\quad b=\frac{-432}{108},\quad c=\frac{-216}{108}
+```
+
+
+**Resultado:** $a=0$, $b=-4$, $c=-2$.
+
+
+## Ecuaciones matriciales
+
+### 61)
+
+
+```math
+\left[\begin{array}{cc}0 & 0\\5 & -5\end{array}\right]X=\left[\begin{array}{c}0\\10\end{array}\right]
+```
+
+
+```math
+5x_1-5x_2=10\Rightarrow x_1=x_2+2
+```
+
+**Resultado:** infinitas soluciones. 
+```math
+X=\left[\begin{array}{c}t + 2\\t\end{array}\right],\quad t\in\mathbb R
+```
+
+
+### 62)
+
+
+```math
+\left[\begin{array}{cc}10 & 5\\2 & 0\end{array}\right]Z=\left[\begin{array}{cc}30 & 15\\16 & 0\end{array}\right]
+```
+
+
+```math
+Z=\left[\begin{array}{cc}0 & \frac{1}{2}\\\frac{1}{5} & -1\end{array}\right]\left[\begin{array}{cc}30 & 15\\16 & 0\end{array}\right]
+```
+
+**Resultado:**
+
+```math
+Z=\left[\begin{array}{cc}8 & 0\\-10 & 3\end{array}\right]
+```
+
+
+### 63)
+
+
+```math
+\left[\begin{array}{cc}-3 & -2\\7 & 8\end{array}\right]C=\left[\begin{array}{c}1\\11\end{array}\right]
+```
+
+
+```math
+C=\left[\begin{array}{cc}- \frac{4}{5} & - \frac{1}{5}\\\frac{7}{10} & \frac{3}{10}\end{array}\right]\left[\begin{array}{c}1\\11\end{array}\right]
+```
+
+**Resultado:**
+
+```math
+C=\left[\begin{array}{c}-3\\4\end{array}\right]
+```
+
+
+### 64)
+
+
+```math
+\left[\begin{array}{cc}-2 & 3\\-3 & 3\end{array}\right]Y=\left[\begin{array}{cc}5 & 35\\9 & 45\end{array}\right]
+```
+
+
+```math
+Y=\left[\begin{array}{cc}1 & -1\\1 & - \frac{2}{3}\end{array}\right]\left[\begin{array}{cc}5 & 35\\9 & 45\end{array}\right]
+```
+
+**Resultado:**
+
+```math
+Y=\left[\begin{array}{cc}-4 & -10\\-1 & 5\end{array}\right]
+```
+
+
+### 65)
+
+
+```math
+\left[\begin{array}{cc}-2 & 5\\2 & -6\end{array}\right]C=\left[\begin{array}{cc}-26 & -7\\34 & 4\end{array}\right]
+```
+
+
+```math
+C=\left[\begin{array}{cc}-3 & - \frac{5}{2}\\-1 & -1\end{array}\right]\left[\begin{array}{cc}-26 & -7\\34 & 4\end{array}\right]
+```
+
+**Resultado:**
+
+```math
+C=\left[\begin{array}{cc}-7 & 11\\-8 & 3\end{array}\right]
+```
+
+
+### 66)
+
+
+```math
+\left[\begin{array}{cc}2 & 6\\-1 & -1\end{array}\right]X=\left[\begin{array}{cc}-10 & -22\\3 & 3\end{array}\right]
+```
+
+
+```math
+X=\left[\begin{array}{cc}- \frac{1}{4} & - \frac{3}{2}\\\frac{1}{4} & \frac{1}{2}\end{array}\right]\left[\begin{array}{cc}-10 & -22\\3 & 3\end{array}\right]
+```
+
+**Resultado:**
+
+```math
+X=\left[\begin{array}{cc}-2 & 1\\-1 & -4\end{array}\right]
+```
+
+
+### 67)
+
+
+```math
+\left[\begin{array}{cc}-4 & -11\\-2 & -7\end{array}\right]Y=\left[\begin{array}{c}-23\\-19\end{array}\right]
+```
+
+
+```math
+Y=\left[\begin{array}{cc}- \frac{7}{6} & \frac{11}{6}\\\frac{1}{3} & - \frac{2}{3}\end{array}\right]\left[\begin{array}{c}-23\\-19\end{array}\right]
+```
+
+**Resultado:**
+
+```math
+Y=\left[\begin{array}{c}-8\\5\end{array}\right]
+```
+
+
+### 68)
+
+
+```math
+\left[\begin{array}{cc}3 & 2\\1 & 3\end{array}\right]X=\left[\begin{array}{c}-9\\-10\end{array}\right]
+```
+
+
+```math
+X=\left[\begin{array}{cc}\frac{3}{7} & - \frac{2}{7}\\- \frac{1}{7} & \frac{3}{7}\end{array}\right]\left[\begin{array}{c}-9\\-10\end{array}\right]
+```
+
+**Resultado:**
+
+```math
+X=\left[\begin{array}{c}-1\\-3\end{array}\right]
+```
